@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProClone - Watermark Remover</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <aside class="sidebar">
+        <h2>Tools</h2>
+        <div class="control-group">
+            <label>Brush Size</label>
+            <input type="range" id="brushSize" min="5" max="100" value="20">
+        </div>
+        <div class="control-group">
+            <label>Opacity</label>
+            <input type="range" id="opacity" min="1" max="100" value="100">
+        </div>
+        <div class="control-group">
+            <label>Hardness</label>
+            <input type="range" id="hardness" min="0" max="100" value="50">
+        </div>
+        <hr>
+        <button id="undoBtn">Undo</button>
+        <button id="downloadBtn">Download</button>
+        <input type="file" id="upload" hidden>
+        <button onclick="document.getElementById('upload').click()">Upload Image</button>
+        
+        <div class="instructions">
+            <p><strong>Alt + Click:</strong> Set Source</p>
+            <p><strong>Click & Drag:</strong> Clone/Paint</p>
+        </div>
+    </aside>
+
+    <main class="workspace">
+        <canvas id="editorCanvas"></canvas>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
